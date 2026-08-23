@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { Toaster } from "@/components/ui/toaster";
+import { Toaster } from "sonner";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const SITE_URL = "https://fb-token-generator.vercel.app";
+const SITE_URL = "https://fb.freekit.online";
 const SITE_TITLE = "FB Page Token Generator - Get Permanent Facebook Page Access Token";
 const SITE_DESCRIPTION = "Free online tool to generate a permanent (never-expiring) Facebook Page Access Token in 2 simple steps. No signup, no data stored. Works instantly.";
 
